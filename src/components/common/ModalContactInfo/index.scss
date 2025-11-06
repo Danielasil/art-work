@@ -1,0 +1,41 @@
+.contact-info-input{
+font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+font-weight: 300;
+padding: 10px;
+width: auto;
+border-radius: 10px;
+margin-left: 10px;
+display: flex;
+flex-direction: column;
+
+}
+.div-line{
+    width: 100%;
+    background-color: rgb(236, 229, 229);
+    height: 1px;
+}
+.modal-title{
+font-size: 25px;
+font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+font-weight: 600;
+}
+.contact-data-container{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+    
+    display: flex;
+
+}
+.contact-edit-inputs{
+display: flex;
+flex-direction: column;
+
+}
+.web-site-text{
+    color: gray;
+}
+.web-site-text:hover{
+color: rgb(100, 93, 93);
+}

@@ -1,0 +1,677 @@
+.profile-container{
+    width: 80vw;
+    min-width: 65vw;  
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    margin-top: 80px;
+    gap:20px; 
+}
+.not-data{
+    color: rgb(192, 192, 192);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.no-link-yet{
+     text-decoration: none;
+     font-size: 12px;
+     font-weight: 300;
+}
+
+.no-link-yet:hover{
+    text-decoration: none;
+}
+
+.profile-card-space{
+    width: 70%;
+    min-width: 70%;
+    height: auto;
+    border-radius: 10px;
+    display: flex; 
+    flex-direction: column;
+    gap: 8px;
+}
+.first-profile-card{
+  
+    display: flex; 
+    background: linear-gradient(to bottom, #f9faf9, #ebf1f3a0);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 10px;
+    border-radius: 10px;
+    align-items: stretch;
+    flex-direction: column;
+   
+    position: relative;
+    
+}
+.image-row{
+    width: 100%;
+  
+    background-color: rgba(209, 216, 213, 0.3);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 180px;
+    position: relative;
+    border-radius: 5px; 
+    z-index: 5;
+}
+.info-profile-row{
+   display: flex;
+   width: 100%;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   padding-top: 30px;
+}
+.div-card {
+    
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+   background: linear-gradient(to bottom, #f9faf9, #ebf1f361);
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-radius: 10px;
+    padding: 20px;
+    padding-bottom: 25px;
+    padding-top: 25px;
+    margin-bottom: 8px;
+    position: relative;
+}
+.div-loading{
+  background-color: #ebefed;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    padding: 20px;
+    padding-bottom: 25px;
+    padding-top: 25px;
+    margin-bottom: 18px;
+  
+}
+.post-and-article-headline-card{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    padding: 20px;
+    padding-bottom: 25px;
+    padding-top: 25px;
+    margin-bottom: 8px;
+    font-size: 18px;
+    font-weight: 500;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.second-profile-card{
+height: auto;
+border-radius: 10px;
+}
+.profile-user-location {
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;  
+  line-clamp: 3;    
+  -webkit-box-orient: vertical;
+}
+
+.profile-user-location.expanded {
+  -webkit-line-clamp: unset;
+  line-clamp: unset;    
+}
+.right-card {
+    width: 30%;
+    min-width: 30%;
+    height: calc(88vh - 10px);
+    border-radius: 10px;
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    justify-content: space-around;
+    align-items: center;
+ 
+    text-align: center;
+     background: linear-gradient(to bottom, #f5f7f59d, #ebf1f3);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+   
+    
+}
+
+.main-info-profile{
+    
+    border-radius: 5px;
+    width: 60%;
+    height: auto;
+    min-height: 130px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;   
+}
+.right-card-tips-container{
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    text-align: center;
+    border-radius: 10px;
+    gap: 5px;
+    min-height: 100px;
+}
+.right-card-profile-progress-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+     gap: 5px;
+     padding: 15px;
+     text-align: center;
+     width: 70%;
+     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+.no-frequent-profile-text{
+    font-size: 14px;
+    font-weight: 300;
+     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+.button-see-most-visited-profile{
+    border-radius: 50px;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+    padding: 10px;
+    width: 120px;
+    background: linear-gradient(to bottom, 
+    #c8d7cf, #d2d2df);
+    border: 1px solid rgb(226, 236, 229);
+    margin-top: 5px;
+ 
+}
+.button-see-most-visited-profile:hover{
+    border: 1px solid white;
+}
+.tips-symbol{
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+.icon-most-visited-profile{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: solid 1px white;
+    margin-bottom: 5px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+.most-visited-profile-name-style{
+      font-size: 18px;
+    font-weight: 400;
+         font-family: "Playfair Display", serif;
+    font-style: oblique;
+    color: #aab1b5;
+}
+.most-visited-profiles-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.progres-profile-graph{
+    margin-top: 15px;
+}
+.secundary-profile-info{
+    border-radius: 5px;
+    width: 40%;
+    min-height: 130px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 5px;
+    padding-top: 30px;
+    gap: 5px;
+    box-shadow: 0 4px 8px rgba(62, 62, 62, 0.1);
+}
+.edit-btn{
+position: absolute;
+right: 20px;
+top:10px;
+z-index: 10;
+}
+
+.style-edit-btn{ 
+box-shadow: 0 4px 8px rgba(62, 62, 62, 0.1);
+padding-bottom: 4px;
+padding-top: 4px;
+border-radius: 100px;
+border: none;
+cursor: pointer;
+color: rgb(204, 207, 204);
+}
+
+.link-space{
+    border-radius: 5px;
+    width:fit-content; 
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    justify-content: center;
+}
+.link-space a{
+    text-decoration:none;
+       color: rgb(164, 169, 167);
+     display: flex;
+    align-items: center;
+    
+    justify-content: center;
+}
+.link-space span{
+    padding-right: 0px;
+    border-radius: 5px;
+    font-size: 14px; margin-right: 5px;
+}
+.profile-user-name{
+    font-family:'Playfair Display', serif;
+    font-size: 30px;
+    font-weight: 600;
+    font-style: oblique;
+    color: #aab1b5;
+}
+
+.profile-user-heading{
+   font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 17px;
+    font-weight: 300;
+}
+.logo-and-info-container{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    max-height: 50px;
+    
+}
+.logo-data-profile{
+    width: 35px;
+    height: 35px; 
+    
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: rgb(194, 196, 201);
+}
+.profile-user-college{
+font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+font-size: 12px;
+font-weight: 200;
+width: 60%;
+
+display: flex;
+justify-content: start;
+align-items: center;
+
+display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.profile-user-company{
+font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+font-size: 12px;
+font-weight: 200;
+width: 60%;
+display: flex;
+justify-content: start;
+align-items: center;
+
+display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+
+}
+.location-and-contact{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: start;
+    
+}
+.contact-dot{
+width: 4%;
+height: 4px;
+max-width: 4px;
+max-height: 4px;
+min-height: 4px;
+min-width: 4px;
+border-radius: 100px;
+margin-left: 9px;
+margin-right: 9px;
+background-color: rgb(179, 179, 179);
+}
+
+.profile-user-location{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 14px;
+    font-weight: 200;
+}
+.profile-user-contact{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    color: #7fb0ca;
+    cursor: pointer;
+}
+.profile-user-contact:hover{
+    text-decoration: underline;
+}
+.about-me-card {
+    background-color:rgb(241, 238, 238);
+    display: flex;
+    flex-direction: column; 
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 8px;
+ 
+}
+
+.title-profile-card{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 19px;
+    font-weight: 400;
+    padding-left: 10px;
+}
+
+.about-info-profile-wraper{
+    border-radius: 5px;
+    max-width:96%;
+    padding: 5px;
+    height: auto;
+    padding-left: 15px;
+    padding-right: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+}
+.title-and-edit-space{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding-right: 10px;
+    margin-bottom: -12px;
+}
+
+.div-card span{
+     margin-bottom: 1px;
+}
+.title-div{
+    
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    margin-bottom: 5px;
+    color: #aab1b5;
+}
+
+.title-education{
+     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: #aab1b5;
+}
+.company-and-industry-space{
+    display: flex; 
+    align-items: center;
+    justify-content: start;
+    width: 80%;
+    gap: 5px;
+}
+.about-text {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.about-text.expanded {
+  -webkit-line-clamp: unset;
+  line-clamp: unset;
+  max-height: none;
+}
+
+.toggle-skills-btn {
+  margin-top: 6px;
+  background: none;
+  border: none;
+  color: white;
+    cursor: pointer;
+    font-size: 14px;
+    padding: 10px;
+    width: 120px;
+    border-radius: 25px;
+    background: linear-gradient(to bottom, #c8d7cf, #d2d2df);
+    border: 1px solid rgb(226, 236, 229);
+    margin-top: 25px;}
+.toggle-skills-btn:hover{
+    border: solid 1px white;
+}
+.toggle-about-btn{
+  margin-top: 6px;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+   padding: 10px;
+   width: 120px;
+   border-radius: 25px;
+   background: linear-gradient(to bottom, #c8d7cf, #d2d2df);
+   border: 1px solid rgb(226, 236, 229);
+   margin-top: 25px;
+}
+.toggle-about-btn:hover{
+    border: solid 1px white;
+}
+.profile-image{
+    width: 180px;
+    height: 180px;
+    object-fit: cover; 
+    border-radius: 100%;
+    background-color: rgb(255, 255, 255);
+   padding: 1px;
+    cursor: pointer;
+    position: absolute;
+    top: 40px;
+     box-shadow: 0 4px 8px rgba(62, 62, 62, 0.1);
+}
+
+.post-list-profile-card {
+width: 100%;
+height: auto;
+border-radius: 10px;
+display: flex;
+align-items: center;
+flex-direction: column;
+}
+
+.cad-no-post-yet{
+    background-color:rgb(237, 239, 237);
+    width: 100%;
+    border-radius: 10px;
+    height: auto;
+    min-height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+    padding-top: 40px;
+    padding-bottom: 30px;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+    font-weight: 400;
+     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-size: 14px; 
+}
+
+@media (max-width: 2080px) and (min-width: 950px) {
+   .profile-container{
+     width: 65vw;
+    
+.right-card {
+  position: sticky;
+  top: 80px; 
+  align-self: flex-start;
+}
+
+}
+}
+
+@media (max-width: 950px) and (min-width: 600px) {
+
+.profile-card-space{
+
+    width: 80%;
+    min-width: 80%;
+    height: auto;
+    border-radius: 10px;
+    display: flex; 
+    flex-direction: column;
+    gap: 20px;
+}
+
+   .profile-container{
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100vw;  
+}
+.right-card {
+    width: 80%;
+    min-height: 250px;
+}
+.profile-card{
+    width: 80%;
+    min-height: 250px;
+}
+
+
+.cad-no-post-yet{
+    margin-bottom: 0px;
+    
+}
+}
+
+@media (max-width: 600px) and (min-width: 490px) {
+     
+.profile-card-space{
+    width: 100%;
+    min-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    display: flex; 
+    flex-direction: column;
+    gap: 20px;
+}
+
+   .profile-container{
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100vw;  
+}
+.right-card {
+    width: 100%;
+    min-height: 250px;
+}
+.profile-card{
+width: 100%;
+    min-height: 250px;
+}
+.location-and-contact{
+    margin-bottom: 3%;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 3px;
+}
+.contact-dot{
+display: none;
+}
+
+.cad-no-post-yet{
+    margin-bottom: 0px;
+
+}
+}
+
+@media (max-width: 490px) and (min-width: 0px) {
+    
+.profile-card-space{
+    width: 100%;
+    min-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    display: flex; 
+    flex-direction: column;
+    gap: 20px;
+    
+}
+
+.cad-no-post-yet{
+    margin-bottom: 0px;
+}
+
+   .profile-container{
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100vw; 
+
+    
+}
+.right-card {
+    width: 100%;
+    height: auto;
+    padding-top: 30px;
+    
+}
+.most-visited-profiles-container{
+    margin-bottom: 20px;
+}
+.profile-card{
+width: 100%;
+    min-height: 250px;
+}
+.profile-user-name{
+    margin-bottom: 12%;
+}
+.location-and-contact{
+    margin-bottom: 4%;
+    gap: 0px;
+}
+.contact-dot{
+display: none;
+}
+
+}

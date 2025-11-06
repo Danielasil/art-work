@@ -1,0 +1,161 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap');
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: #212121;
+  background-color: rgba(255, 255, 255, 0.87);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  min-width: 320px;
+  min-height: 100vh;
+  justify-content: center;
+  align-items: center;
+}
+
+.ant-modal-mask {
+    background: linear-gradient(to bottom,
+     rgba(255, 255, 255, 0.105),
+     rgba(224, 224, 232, 0.3607843137))!important;
+    backdrop-filter: blur(5px)!important;
+    -webkit-backdrop-filter: blur(5px)!important;
+}
+.ant-progress-text .anticon-check {
+  color: rgba(135, 150, 141, 0.3) !important; 
+}
+.ant-modal-content {
+ background-color: rgb(255, 255, 255)!important;
+}
+.ant-modal-close-x {
+  width: 32px !important;
+  height: 32px !important;
+  border-radius: 100%;
+  background-color: rgba(0, 0, 0, 0.05);
+  transition: all 0.2s ease;
+}
+:where(.css-dev-only-do-not-override-xepvsj) 
+.ant-modal .ant-modal-close-x:hover {
+  background-color:transparent !important; 
+}
+
+.ant-modal-header {
+  background-color:t!important;}
+  .ant-modal-close-x svg {
+  color: white; 
+}
+.EmojiPickerReact {
+  width: 400px !important;
+  height: 300px !important;
+   background: linear-gradient(to bottom, rgba(222, 231, 226, 0.8), rgba(224, 224, 232, 0.6))!important;
+    backdrop-filter: blur(5px)!important;
+  border: 1px solid #d6d6d679 !important;
+  border-radius: 10px !important;
+  font-family: system-ui, -apple-system, 
+  BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, 
+  "Open Sans", "Helvetica Neue", sans-serif !important;
+
+}
+
+.EmojiPickerReact .epr-header {
+  background: linear-gradient(to bottom, rgba(222, 231, 226, 0.6980392157), rgba(224, 224, 232, 0.3607843137))!important;
+    backdrop-filter: blur(5px)!important;
+  border-bottom: 1px solid #bebebe !important;
+}
+
+.EmojiPickerReact .epr-category-nav { 
+  background: linear-gradient(to bottom, rgba(222, 231, 226, 0.6980392157), rgba(224, 224, 232, 0.3607843137))!important;
+  backdrop-filter: blur(5px)!important;
+}
+
+.EmojiPickerReact .epr-emoji:hover {
+  background-color: rgba(111, 111, 111, 0.1) !important;
+}
+
+.EmojiPickerReact ::-webkit-scrollbar {
+  width: 8px;
+}
+.EmojiPickerReact ::-webkit-scrollbar-thumb {
+  background-color: #b0b0b0;
+  border-radius: 4px;
+}
+.epr-main {
+  background-color: #d7d7d7 !important;
+  border-radius: 14px !important;
+}
+
+.epr-category-nav {
+  background-color: #bbbbbb !important;
+  border-bottom: 1px solid #bcbcbc !important;
+}
+
+.epr-category-nav button {
+  filter: invert(1) opacity(0.8) !important;
+  transition: all 0.2s ease;
+}
+.epr-category-nav button:hover {
+  filter: invert(1) opacity(1) !important;
+
+}
+
+.epr-search-container input {
+  background-color: rgba(222, 231, 226, 0.6980392157)!important;
+  color: #868686 !important;
+}
+
+.epr-emoji-category-content {
+  background-color: #dcdcdc !important;
+}
+
+.epr-emoji-category-content .epr-emoji:hover {
+  background-color: #b5b5b5 !important;
+  border-radius: 8px !important;
+}
+
+.Toastify__toast {
+   background: rgba(224, 230, 225, 0.75) !important;
+  backdrop-filter: blur(6px) !important;
+  color: #363636 !important;
+  border-radius: 10px !important;
+  font-family: system-ui, sans-serif !important;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2) !important;
+  
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-weight: 300;
+}
+
+.Toastify__toast--success {
+   border-left: 1px solid #c8cec8 !important;
+}
+
+.Toastify__toast--error {
+  border-left: 1px solid #c8cec8 !important;
+}
+
+.Toastify__toast--info {
+   border-left: 1px solid #c8cec8 !important;
+}
+
+.Toastify__toast--warning {
+   border-left: 1px solid #c8cec8 !important;
+}
+
+.Toastify__close-button {
+  color: #363636 !important;
+  opacity: 0.8 !important;
+  transition: all 0.2s ease;
+}
+
+.Toastify__close-button:hover {
+  opacity: 1 !important;}

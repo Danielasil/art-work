@@ -1,0 +1,56 @@
+.carousel-container {
+ position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.carousel-slide {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 630px;
+  width: 100%;
+}
+
+.galery-element-img {
+  min-width: 90%;
+  width: auto; 
+  height: 600px;
+  object-fit: cover; 
+  border-radius: 10px;
+}
+
+.my-carousel-prev,
+.my-carousel-next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.6rem;
+  color: white;
+  background: rgba(146, 161, 157, 0.4);
+  border-radius: 100px;
+  width: 45px;
+  height: 45px;
+   display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  z-index: 10;
+}
+.my-carousel-prev:hover{
+   background: rgba(120, 134, 130, 0.368); 
+}.my-carousel-next:hover{
+   background: rgba(120, 134, 130, 0.368); 
+}
+.my-carousel-prev { left: -40px; }
+.my-carousel-next { right: -40px; }
+
+.transparent-modal .ant-modal-content {
+  background: transparent !important;
+  box-shadow: none !important; }
+
+.transparent-modal .ant-modal-body {
+  background: transparent !important;
+  padding: 0; }

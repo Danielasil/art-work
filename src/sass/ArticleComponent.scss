@@ -1,0 +1,195 @@
+.post-article-container{
+       display: flex;
+        flex-direction: column;
+        align-items: center;
+        align-content: center;
+        justify-content: center;
+        padding-top: 70px;
+        width: 96vw;
+        height: 96vh;
+        box-sizing: border-box;
+        max-width: 100%;
+        overflow-x: hidden;
+}
+.article-container{
+    width: 55%;
+    min-height: 70lvh;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding-top: 5px;
+    border-radius: 10px;
+    padding-bottom: 5px;
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    background: linear-gradient(to bottom, rgba(236, 246, 239, 0.4745098039), #f3f7f8);
+}
+.article-title-container{
+    background-color: white;
+    width: 74%;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    font-size: 20px;
+    font-weight: 600;
+    display: flex;
+     border-radius: 10px;
+    padding: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.space-banner-preview {
+  width: 100%;
+  height: 100%;
+  max-height: 220px;
+  min-height: 150px;
+  background-size: cover;  
+  background-position: center;
+  border-radius: 10px;
+}
+.space-banner-preview:hover{
+    opacity: 0.8;
+}
+.article-banner{
+    margin-top: 20px;
+    border-radius: 5px; 
+    border: 1px dashed #b9b9b971;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    
+    background-color: rgba(109, 112, 111, 0.126);
+  border-radius: 10px;    
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  justify-content: center;
+  width: 75%;
+  height: 220px;
+  cursor: pointer;
+   font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+    font-size: 14px;
+    font-weight: 500; 
+   color: rgba(138, 152, 144, 0.6);
+}
+.containter-banner-text-and-icon{
+display: flex;
+  flex-direction: column;
+  align-items: center; 
+  justify-content: center;
+  width: 100%;
+  color: white;
+}
+.article-banner:hover{
+    opacity: 0.8;
+}
+.article-title-input{
+    width: 100%;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    outline: none;
+    border: none;
+    font-weight: 400;
+    font-size: 20px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+    background-color: transparent;
+}
+.banner-icon{
+    color: white;
+}
+.footer-button-post-article-container{
+    background-color: transparent;
+}
+.post-article-btn{
+    height: auto;
+    padding-bottom: 8px;
+    padding-top: 8px;
+    border-radius: 60px;
+    border: none;
+    background: linear-gradient(to bottom, #c8d7cf, #cacad3);
+    padding-left: 30px;
+    padding-right: 30px;
+    font-weight: 400;
+    font-size: 17px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+    color: white;
+    cursor: pointer;
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+.post-article-btn:hover{
+    border: 1px solid white;
+}
+.centered-modal .ant-modal-body {
+    width: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  justify-content: center; 
+  text-align: center;
+  
+}
+.editor-container-article{
+     width: 75%;
+border-radius: 8px;
+    padding: 8px;
+    height: auto;
+    position: relative;
+    overflow: hidden;
+    background-color: white;
+ 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+ border-radius: 10px;
+}
+.edit-article-input{
+ 
+    border: none;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    padding: 10px;
+    width: 95%;
+    min-height: 80px;
+    height: auto;
+    resize: none;
+    border-radius: 5px;
+    outline: none;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+    font-size: 14px;
+    font-weight: 300;
+    color: rgba(0, 0, 0, 0.8);
+
+}
+.post-article-button {
+
+    padding-bottom: 8px;
+    padding-top: 8px;
+    border-radius: 60px;
+    border: none;
+    background: linear-gradient(to bottom, #c8d7cf, #cacad3);
+    font-weight: 400;
+    font-size: 14px;
+    width: 15%;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+    color: white;
+    cursor: pointer;}
+
+
+@media (max-width: 950px) and (min-width: 600px) {
+ .article-container{
+    width: 70%;
+    min-height: 70lvh;}
+
+}
+
+@media (max-width: 600px) and (min-width: 490px) {
+   .article-container{
+    width: 90%;
+    min-height: 70lvh;}
+}
+
+@media (max-width: 490px) and (min-width: 0px) {
+.article-container{
+    width: 90%;
+    min-height: 70lvh;}
+
+}

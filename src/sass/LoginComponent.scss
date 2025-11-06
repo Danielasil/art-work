@@ -1,0 +1,182 @@
+.login-container{
+
+    background: linear-gradient(to bottom, #e7ece9, #dddde5);
+   
+display: flex;
+align-content: center;
+justify-content: center;
+width: 100vw;
+height: 100vh;
+}
+
+.login-btn{
+    width: 100%;
+    height: auto;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    cursor: pointer;
+     background: linear-gradient(to bottom, #c8d7cf, #cacad3);
+   
+    border: none;
+    border-radius: 25px;
+    margin-top: 15px;
+}
+.login-btn:hover{
+    background-color: #005582;
+}
+.btn-text-login{
+    color: white;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 500;
+    font-size: 15px;
+}
+.login-btn-space{
+    display: flex;
+    align-content: center;
+    justify-content: center;
+}
+.login-text{
+    color: rgb(48, 48, 88);
+}
+.auth-inputs{
+    display: flex;
+    flex-direction: column;
+    width: auto;
+    padding-top: 3%;
+    gap: 10px;
+    width: 100%;
+}
+
+.login-input{
+    background-color: rgba(248, 248, 248, 0.4); 
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    outline: none;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 14px;
+    color: rgba(0, 0, 0, 0.5);
+    margin-bottom: 4%;
+    
+    height: 23px;
+}
+.login-input:focus{
+    outline: rgb(255, 255, 255) 1px solid;
+}
+::placeholder{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 14px;
+    color: rgba(0, 0, 0, 0.5);
+}
+.artwork-logo{
+    height: 45px;
+    width: auto;
+    position: absolute;
+    left: 3%;
+    top: 3%;
+
+}
+.login-wrapper{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    width: 60vh;
+    min-width: 200px;
+    max-width: 70vw; 
+}
+
+.heading{
+font-family:'Playfair Display', serif;
+font-style: oblique;
+
+        font-weight: 600;
+        font-size: 50px;
+        color: rgba(176, 194, 174, 0.9);
+        
+}
+
+.heading-join-now{
+    font-family:'Playfair Display', serif;
+font-style: oblique;
+        font-weight: 600;
+        font-size: 40px;
+        color: rgba(176, 194, 174, 0.9);
+        
+}
+.sub-heading{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 400;
+    color: rgba(76, 104, 87, 0.6);
+    font-size: 14px;
+    margin-top: -20px;
+}
+.separator-lines {
+  display: flex;
+  align-items: center;
+  gap: .75rem;            
+  color: #bdc0c6b0;         
+  font: 500 0.875rem/1 system-ui, sans-serif;
+}
+
+.separator-lines::before,
+.separator-lines::after {
+  content: "";
+  flex: 1 1 auto;          
+  block-size: .5px;  
+  background: currentColor;
+  opacity: .4;            
+}
+
+.separador > span {
+  white-space: nowrap;
+}
+.google-btn-container{
+    width: 100%;
+    max-height: 40px;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: rgb(250, 246, 246) 1px solid;
+    gap: 10px;
+}
+.google-btn-text {
+    color: rgb(0, 0, 0);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 500;
+    font-size: 15px;
+}
+.google-logo{
+    height: 20px;;
+}
+.apple-logo{
+    height: 23px;
+}
+.apple-btn-container{
+    width: 100%;
+    max-height: 40px;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: black 1px solid;
+    gap: 10px;
+}
+.go-to-signup{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.join-now{
+    color: #87aed6;
+    text-decoration: none;
+    margin-left: 5px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 12px;
+    font-weight: bolder;
+    cursor: pointer;
+}
